@@ -1,0 +1,763 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* ===== NAVBAR ===== */
+.nav {
+	width:100%;
+	display: flex;
+	justify-content: space-around;
+	text-align:center;
+	padding: 20px 0;
+}
+
+.nav-left {
+   font-size: 30px;
+   font-weight: bolder;
+}
+
+.nav-right {
+	padding: 10px 0;
+}
+
+.nav-right ul li { 
+   display: inline;	
+   margin: 0 30px;
+}
+
+.nav-right ul li a {
+	text-decoration: none;
+	font-size: 17px;
+	color: black;
+}
+
+/* nav media */
+/*@media(max-width:998px) {
+  .nav .nav-right {
+  	position: absolute;
+  	top:85px;
+  	background-color: white;
+  }
+  .nav {
+  	height: 150px;
+  }
+}*/
+
+/* ===== PAGE 1 ===== */
+.page1 {
+    width: 100%;
+    text-align: center;
+    background-image: url("crd24.jpg");
+    padding: 70px 0 35px;
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: overlay;
+    color: white;
+}
+
+/* main box */
+.page1 .minibox {
+    margin: 160px auto;
+    width: 100%;
+    max-width: 700px; /* prevents stretching on large screens */
+    padding: 0 20px;   /* good for mobile */
+}
+
+/* ---------- MOBILE VIEW FIXES ---------- */
+@media (max-width: 600px) {
+    .page1 {
+        padding: 60px 0 30px;
+    }
+
+    .page1 .minibox {
+        margin: 100px auto 40px;
+        padding: 0 15px;
+    }
+
+    .page1 h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .page1 p {
+        font-size: 15px;
+    }
+}
+
+/* ---------- TABLET VIEW ---------- */
+/*@media (max-width: 900px) {
+    .page1 {
+        padding: 70px 0 35px;
+    }
+
+    .page1 .minibox {
+        margin: 120px auto 50px;
+    }
+}*/
+
+
+.page1 h3 {
+	margin: 10px 0;
+	font-size: 25px;
+}
+
+.page1 h1 {
+	margin: 10px 0;
+	font-size:65px;
+}
+
+.page1 i {
+	margin: 15px 0;
+	font-size:20px;
+}
+
+.page1 button {
+	margin:25px 0;
+	padding: 20px 40px;
+	border-radius:30px;
+	background-color: orange;
+	color: white;
+	font-size: 17px;
+	transition: all 0.5s;
+	cursor: pointer;
+	border:none;
+}
+
+.page1 .minibox button span {
+	cursor: pointer;
+	display: inline-block;
+	position: relative;
+	transition:0.5s;
+}
+
+.page1 .minibox button span:after {
+   content: '\00bb';
+   position: absolute;
+   opacity: 0;
+   top:0;
+   right: -20px;
+   transition: 0.5s;
+} 
+
+.page1 .minibox button:hover span {
+   padding-right: 25px;
+}
+
+.page1 .minibox button:hover span:after {
+	opacity: 1;
+	right: 0 ;
+}
+
+/* ===== PAGE 2 ===== */
+.second-page h1 {
+	margin:80px 0;
+	text-align: center;
+	font-size:45px;
+}
+
+.page2 {
+	width:100%;
+	height: 100%;
+	display: grid;
+	grid-template-columns:repeat(2, 500px);
+	grid-template-rows:repeat(3, 300px) ;
+	gap:15px;
+	justify-content: center;
+}
+
+.page2 .box {
+	border-radius: 10px;
+}
+
+.page2 .box1 {
+	background-image: url(crd3.jpg);
+	background-size: cover;
+	background-color: rgba(0, 0, 0, 0.6);
+	background-blend-mode: overlay;
+	grid-row-start: 1;
+	grid-row-end: 3;
+	text-align: center;
+}
+
+.page2 .box1 .content {
+	margin: 230px auto;
+	color: white;
+}
+
+.page2 .box1 .content h3 {
+	margin: 10px 0;
+}
+
+.page2 .box1 .content h1 {
+	margin: 10px 0;
+	font-size: 35px;
+}
+
+.page2 .box1 .content p {
+	margin: 25px 0;
+}
+
+.page2 .content1 {
+	color: white;
+	margin:80px auto;
+	text-align: center;
+}
+
+.page2 .content1 h3 {
+	margin: 10px 0;
+}
+
+.page2 .content1 h1 {
+	margin: 10px 0;
+	font-size: 35px;
+}
+
+.page2 .content1 p {
+	margin: 20px 0;
+}
+
+.page2 .content2 {
+	color: white;
+	margin:80px auto;
+	text-align: center;
+}
+
+.page2 .content2 h3 {
+	margin: 10px 0;
+}
+
+.page2 .content2 h1 {
+	margin: 10px 0;
+	font-size: 35px;
+}
+
+.page2 .content2 p {
+	margin:30px 0;
+}
+
+.page2 .box2 {
+	background-image: url(crd5.jpg);
+	background-size: cover;
+	background-blend-mode: overlay;
+	background-color: rgba(0, 0, 0, 0.6);
+}
+
+.page2 .box3 {
+	background-image: url(crd9.jpg);
+	background-size: cover;
+	background-blend-mode: overlay;
+	background-color: rgba(0, 0, 0, 0.6);
+}
+
+.page2 .box4 {
+	background-image: url(crd6.jpg);
+	background-size: cover;
+	background-blend-mode: overlay;
+	background-color: rgba(0, 0, 0, 0.6);
+}
+
+.page2 .box5 {
+	background-image: url(crd25.png);
+	background-size: cover;
+	background-blend-mode: overlay;
+	background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* page2 media */
+@media(max-width:886px) {
+	.page2 {
+		grid-template-columns: repeat(1, 52vmax);
+	}
+}
+
+/* ===== PAGE 3 ===== */
+.page3 {
+    width: 100%;
+    background-image: url("crd10.jpg");
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: overlay;
+    margin: 35px 0;
+}
+
+/* main content box */
+.page3 .center {
+    color: white;
+    width: 65%;
+    margin: auto;
+    text-align: center;
+    padding: 150px 0;
+}
+
+/* ---------- MOBILE VIEW FIX ---------- 
+@media (max-width: 600px) {
+    .page3 .center {
+        width: 90%;          /* expand for mobile 
+        padding: 80px 0;     /* reduce large padding */
+    }
+
+    /*.page3 h1 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .page3 p {
+        font-size: 15px;
+        line-height: 1.5;
+    }*/
+/*}*/*/
+/* ---------- TABLET VIEW ---------- */
+/*@media (max-width: 900px) {
+    .page3 .center {
+        width: 80%;
+        padding: 110px 0;
+    }
+}*/
+
+.page3 h3 {
+	margin: 10px 0;
+	font-size: 25px;
+}
+
+.page3 h1 {
+	margin: 10px 0;
+	font-size: 70px;
+}
+
+.page3 p {
+	margin: 25px 0;
+	font-size: 18px;
+}
+
+.page3 button {
+	padding: 25px 35px;
+	font-size: 15px;
+	border-radius:35px;
+	color: white;
+	border: solid orange;
+	background-color: orange;
+	transition: all 0.5s;
+	cursor: pointer;
+}
+
+.page3 .center button span {
+	cursor: pointer;
+	display: inline-block;
+	position: relative;
+	transition:0.5s;
+}
+
+.page3 .center button span:after {
+   content: '\00bb';
+   position: absolute;
+   opacity: 0;
+   top:0;
+   right: -20px;
+   transition: 0.5s;
+} 
+
+.page3 .center button:hover span {
+   padding-right: 25px;
+}
+
+.page3 .center button:hover span:after {
+	opacity: 1;
+	right: 0 ;
+}
+
+/* ===== PAGE 4 ===== */
+.page4 {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	padding: 30px 0;
+	gap:20px;
+}
+
+.page4 .box {
+	width:350px;
+	height:400px;
+	color: white;
+	padding:100px 0;
+	border-radius:15px;
+	text-align: center;
+}
+
+.page4 .box h3 {
+	margin: 10px 0;
+}
+
+.page4 .box h1 {
+	margin: 10px 0;
+}
+
+.page4 .box p {
+	margin: 15px 0;
+}
+
+.page4 .box button {
+	margin: 25px 0;
+	padding: 10px 25px;
+	border-radius: 30px;
+	border:solid white;
+	background: transparent;
+	color: white;
+}
+
+.page4 .box1 {
+	background-color: rgba(0, 0, 0, 0.9);
+}
+
+.page4 .box2 {
+	background-color: rgba(0, 0, 0, 0.9);
+}
+
+.page4 .box3 {
+	background-color: orange;
+}
+
+.page4 .box1:hover {
+	background-color: orange;
+}
+
+.page4 .box2:hover {
+	background-color: orange;
+}
+
+.page4 .box3:hover {
+	background-color: black;
+}
+
+/* ===== TOPIC ===== */
+.topic h1 {
+	text-align: center;
+	padding: 30px 0;
+	font-size:50px;
+	background-color: rgba(240, 237, 228, 1.0);
+}
+
+/* ===== PAGE 5 ===== */
+.page5 {
+	display:grid;
+	grid-template-columns: repeat(3, 350px);
+	grid-template-rows: repeat(3, 380px);
+	gap:15px;
+	justify-content: center;
+	padding:10px 0;
+	background-color: rgba(240, 237, 228, 1.0);
+}
+
+.page5 .box {
+	height: 100%;
+	width: 100%;
+	text-align: center;
+}
+
+.page5 .box h2 {
+	margin: 10px 0;
+}
+
+.page5 .box p {
+	margin: 15px 0;
+}
+
+.page5 .box h5 {
+	margin: 10px 0;
+}
+
+.page5 .box1 .boximg1,
+.page5 .box2 .boximg2,
+.page5 .box3 .boximg3,
+.page5 .box4 .boximg4,
+.page5 .box5 .boximg5,
+.page5 .box6 .boximg6,
+.page5 .box7 .boximg7,
+.page5 .box8 .boximg8,
+.page5 .box9 .boximg9 {
+	width:345px;
+	height:200px;
+}
+
+/* page5 media */
+/*@media(max-width:1093px) {
+	.page5 {
+		grid-template-columns: repeat(2, 45vmax);
+	}
+}
+
+@media(max-width:750px) {
+	.page5 {
+		grid-template-columns: repeat(1, 40vmax);
+	}
+}
+
+@media(max-width: 500px) {
+	.page5 {
+		grid-template-columns: repeat(1, 40vmax);
+	}
+}*/
+
+/* ===== PAGE 6 ===== */
+.page6 {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap:15px;
+	padding:70px 0;
+}
+
+.page6 .box {
+	width:300px;
+	height:350px;
+}
+
+.page6 .box1 {
+	background-image: url("crd20.jpg");
+	background-size: cover;
+}
+
+.page6 .box2 {
+	background-image: url("crd21.jpg");
+	background-size: cover;
+}
+
+.page6 .box3 {
+	background-image: url("crd22.jpg");
+	background-size: cover;
+}
+
+.page6 .box4 {
+	background-image: url("crd23.jpg");
+	background-size: cover;
+}
+
+.topic2 h1 {
+	font-size: 45px;
+	text-align: center;
+	padding: 20px;
+	margin: 30px 0;
+}
+.footer {
+  background-color: #111;
+  color: #ddd;
+  padding: 50px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-about, .footer-links, .footer-contact {
+  width: 300px;
+  margin: 20px;
+}
+
+.footer h2, 
+.footer h3 {
+  color: orange;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 10px 0;
+}
+
+.footer-links ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: orange;
+}
+
+.footer-contact .social-icons {
+  margin-top: 15px;
+}
+
+.footer-contact .social-icons a {
+  color: #ddd;
+  margin: 0 10px;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.footer-contact .social-icons a:hover {
+  color: orange;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Responsive */
+/*@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-about, .footer-links, .footer-contact {
+    width: 100%;
+    margin: 15px 0;
+  }
+}*/
+
+/* ---------- NAVBAR RESPONSIVE ---------- */
+@media (max-width: 998px) {
+    .nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .nav .nav-right {
+        position: relative;
+        top: 0;
+        background-color: transparent;
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .nav-right ul li {
+        display: block;
+        margin: 10px 0;
+    }
+}
+
+/* ---------- PAGE 1 MOBILE ---------- */
+@media (max-width: 600px) {
+    .page1 {
+        padding: 60px 0 30px;
+    }
+
+    .page1 .minibox {
+        margin: 100px auto 40px;
+        padding: 0 15px;
+    }
+
+    .page1 h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .page1 i {
+        font-size: 15px;
+    }
+
+    .page1 button {
+        padding: 15px 30px;
+        font-size: 15px;
+    }
+}
+
+/* ---------- PAGE 2 RESPONSIVE ---------- */
+@media (max-width: 886px) {
+    .page2 {
+        grid-template-columns: 1fr; /* single column layout */
+        justify-items: center;
+        grid-auto-rows: minmax(300px, auto);
+    }
+
+    .page2 .box {
+        width: 90%; /* fit within mobile screen */
+    }
+}
+
+/* ---------- PAGE 3 MOBILE ---------- */
+@media (max-width: 600px) {
+    .page3 .center {
+        width: 90%;
+        padding: 80px 0;
+    }
+
+    .page3 h1 {
+        font-size: 26px;
+        line-height: 1.3;
+    }
+
+    .page3 p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .page3 button {
+        padding: 15px 25px;
+        font-size: 14px;
+    }
+}
+
+/* ---------- PAGE 5 RESPONSIVE ---------- */
+@media (max-width: 1093px) {
+    .page5 {
+        grid-template-columns: repeat(2, 45vmax);
+    }
+}
+
+@media (max-width: 750px) {
+    .page5 {
+        grid-template-columns: 1fr;
+    }
+
+    .page5 .box img {
+        width: 90%; /* responsive image */
+        height: auto;
+    }
+}
+
+/* ---------- PAGE 6 RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    .page6 {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .page6 .box {
+        width: 90%;
+        height: auto;
+    }
+}
+
+/* ---------- FOOTER RESPONSIVE ---------- */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-about, .footer-links, .footer-contact {
+        width: 100%;
+        margin: 15px 0;
+    }
+}
+
+
